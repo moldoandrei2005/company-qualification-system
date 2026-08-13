@@ -1,0 +1,377 @@
+[
+  {
+    "id": "q01_logistics_romania",
+    "query": "Logistic companies in Romania",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "eq",
+            "value": "RO"
+          },
+          {
+            "type": "semantic",
+            "id": "logistics_provider",
+            "statement": "The company directly transports, forwards, stores, distributes, or delivers goods for external customers.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "Rank Romanian companies that directly provide logistics services.",
+      "evidence_limitations": [
+        "A profile may not distinguish a logistics operator from a logistics software or equipment vendor."
+      ]
+    }
+  },
+  {
+    "id": "q02_public_software",
+    "query": "Public software companies with more than 1,000 employees",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "is_public",
+            "operator": "eq",
+            "value": true
+          },
+          {
+            "type": "hard_filter",
+            "field": "employee_count",
+            "operator": "gt",
+            "value": 1000
+          },
+          {
+            "type": "semantic",
+            "id": "software_company",
+            "statement": "The company develops and sells software products as a core business.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "Rank public software-product companies with more than 1,000 employees.",
+      "evidence_limitations": [
+        "Employee estimates may be missing or outdated."
+      ]
+    }
+  },
+  {
+    "id": "q03_food_france",
+    "query": "Food and beverage manufacturers in France",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "eq",
+            "value": "FR"
+          },
+          {
+            "type": "semantic",
+            "id": "food_beverage_manufacturer",
+            "statement": "The company physically manufactures food or beverage products.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "Rank French companies that manufacture food or beverage products.",
+      "evidence_limitations": [
+        "Profiles may blur manufacturers, distributors, restaurants, and retailers."
+      ]
+    }
+  },
+  {
+    "id": "q04_cosmetics_packaging",
+    "query": "Companies that could supply packaging materials for a direct-to-consumer cosmetics brand",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "packaging_supplier",
+            "statement": "The company manufactures or directly supplies physical packaging materials or packaging components.",
+            "website_verifiable": true
+          },
+          {
+            "type": "semantic",
+            "id": "cosmetics_packaging_fit",
+            "statement": "The company's packaging offering is suitable for cosmetics products and direct-to-consumer fulfillment requirements.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "Rank packaging suppliers whose physical products are suitable for a direct-to-consumer cosmetics brand.",
+      "evidence_limitations": [
+        "Compatibility, order minimums, and regulatory requirements may require website or supplier verification."
+      ]
+    }
+  },
+  {
+    "id": "q05_us_construction",
+    "query": "Construction companies in the United States with revenue over $50 million",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "eq",
+            "value": "US"
+          },
+          {
+            "type": "hard_filter",
+            "field": "revenue",
+            "operator": "gt",
+            "value": 50000000
+          },
+          {
+            "type": "semantic",
+            "id": "construction_contractor",
+            "statement": "The company directly performs construction, general contracting, or specialized building and infrastructure work.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "Rank United States construction contractors with annual revenue above $50 million.",
+      "evidence_limitations": [
+        "Revenue estimates may be missing or imprecise."
+      ]
+    }
+  },
+  {
+    "id": "q06_pharma_switzerland",
+    "query": "Pharmaceutical companies in Switzerland",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "eq",
+            "value": "CH"
+          },
+          {
+            "type": "semantic",
+            "id": "pharmaceutical_company",
+            "statement": "The company discovers, develops, manufactures, or commercializes pharmaceutical medicines as a core business.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "Rank Swiss companies directly engaged in pharmaceutical medicines.",
+      "evidence_limitations": [
+        "Profiles may confuse pharmaceutical companies with medical-device, biotech-service, or distribution firms."
+      ]
+    }
+  },
+  {
+    "id": "q07_b2b_hr_saas",
+    "query": "B2B SaaS companies providing HR solutions in Europe",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "in_region",
+            "value": "Europe"
+          },
+          {
+            "type": "hard_filter",
+            "field": "business_model",
+            "operator": "contains_all",
+            "value": [
+              "B2B",
+              "SaaS"
+            ]
+          },
+          {
+            "type": "semantic",
+            "id": "hr_software",
+            "statement": "The company provides software for human-resources functions such as recruiting, payroll, workforce management, employee administration, or performance management.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "Rank European B2B SaaS providers whose core product supports HR workflows.",
+      "evidence_limitations": [
+        "Business-model labels may be incomplete even for genuine B2B SaaS companies."
+      ]
+    }
+  },
+  {
+    "id": "q08_clean_energy_startups",
+    "query": "Clean energy startups founded after 2018 with fewer than 200 employees",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "year_founded",
+            "operator": "gt",
+            "value": 2018
+          },
+          {
+            "type": "hard_filter",
+            "field": "employee_count",
+            "operator": "lt",
+            "value": 200
+          },
+          {
+            "type": "semantic",
+            "id": "clean_energy",
+            "statement": "The company's core product or service directly enables renewable energy, energy decarbonization, or clean-energy infrastructure.",
+            "website_verifiable": true
+          },
+          {
+            "type": "semantic",
+            "id": "startup",
+            "statement": "The company operates as an early-stage growth-oriented startup rather than an established incumbent, project asset, or subsidiary brand.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "Rank clean-energy startups founded after 2018 with fewer than 200 employees.",
+      "evidence_limitations": [
+        "Startup status is subjective, and employee and founding-year estimates may be missing."
+      ]
+    }
+  },
+  {
+    "id": "q09_fast_growing_fintech",
+    "query": "Fast-growing fintech companies competing with traditional banks in Europe",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "in_region",
+            "value": "Europe"
+          },
+          {
+            "type": "semantic",
+            "id": "fintech_provider",
+            "statement": "The company directly provides technology-led financial products or services to customers.",
+            "website_verifiable": true
+          },
+          {
+            "type": "semantic",
+            "id": "bank_competitor",
+            "statement": "The company offers accounts, payments, lending, investing, or related financial services that substitute for services from traditional banks.",
+            "website_verifiable": true
+          },
+          {
+            "type": "semantic",
+            "id": "fast_growth",
+            "statement": "The available evidence indicates rapid recent growth in customers, revenue, employees, funding, transactions, products, or geographic reach.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "Rank fast-growing European fintech providers that directly compete with traditional banking services.",
+      "evidence_limitations": [
+        "The dataset may not contain current growth evidence, and bank competition may be indirect."
+      ]
+    }
+  },
+  {
+    "id": "q10_ecommerce_platforms",
+    "query": "E-commerce companies using Shopify or similar platforms",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "ecommerce_operator",
+            "statement": "The company operates an online store that sells physical or digital products to customers.",
+            "website_verifiable": true
+          },
+          {
+            "type": "semantic",
+            "id": "hosted_commerce_platform",
+            "statement": "The company's online store uses Shopify or a similar hosted e-commerce platform.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "Rank e-commerce operators using Shopify or comparable hosted commerce platforms.",
+      "evidence_limitations": [
+        "The profile dataset rarely identifies website technology; reliable verification may require inspecting the live website."
+      ]
+    }
+  },
+  {
+    "id": "q11_scandinavian_renewables",
+    "query": "Renewable energy equipment manufacturers in Scandinavia",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "in_region",
+            "value": "Scandinavia"
+          },
+          {
+            "type": "semantic",
+            "id": "equipment_manufacturer",
+            "statement": "The company physically manufactures equipment, machinery, or major hardware components.",
+            "website_verifiable": true
+          },
+          {
+            "type": "semantic",
+            "id": "renewable_energy_equipment",
+            "statement": "The manufactured equipment is directly used to generate, store, transmit, install, or operate renewable energy.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "Rank Scandinavian manufacturers of equipment used directly in renewable-energy systems.",
+      "evidence_limitations": [
+        "Profiles may blur equipment manufacturers, installers, developers, and project operators."
+      ]
+    }
+  },
+  {
+    "id": "q12_ev_battery_components",
+    "query": "Companies that manufacture or supply critical components for electric vehicle battery production",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "battery_input_provider",
+            "statement": "The company manufactures or directly supplies physical materials, components, production equipment, or subsystems used in battery production.",
+            "website_verifiable": true
+          },
+          {
+            "type": "semantic",
+            "id": "critical_ev_battery_role",
+            "statement": "The supplied offering has a direct and important role in electric vehicle battery production, performance, safety, or manufacturing scale.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "Rank companies that manufacture or directly supply critical physical inputs for electric vehicle battery production.",
+      "evidence_limitations": [
+        "Battery-grade specifications and explicit EV supply relationships may not be available in company profiles."
+      ]
+    }
+  }
+]

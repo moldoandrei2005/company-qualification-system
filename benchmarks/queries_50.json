@@ -1,0 +1,60 @@
+[
+  {"id":"b01","category":"industry_location","query":"Logistics service providers in Poland"},
+  {"id":"b02","category":"industry_location","query":"Pharmaceutical manufacturers in Germany"},
+  {"id":"b03","category":"industry_location","query":"Food and beverage manufacturers in Italy"},
+  {"id":"b04","category":"industry_location","query":"Construction contractors in France"},
+  {"id":"b05","category":"industry_location","query":"Fintech companies in the United Kingdom"},
+  {"id":"b06","category":"industry_location","query":"Renewable energy companies in Scandinavia"},
+  {"id":"b07","category":"industry_location","query":"Software product companies in the United States"},
+  {"id":"b08","category":"industry_location","query":"Environmental consulting firms in Europe"},
+
+  {"id":"b09","category":"structured","query":"Public software companies with more than 5,000 employees"},
+  {"id":"b10","category":"structured","query":"Private European companies founded after 2020 with fewer than 100 employees"},
+  {"id":"b11","category":"structured","query":"United States construction companies with revenue above $100 million"},
+  {"id":"b12","category":"structured","query":"Public retailers with more than 10,000 employees"},
+  {"id":"b13","category":"structured","query":"Private B2B SaaS companies in Europe with fewer than 500 employees"},
+  {"id":"b14","category":"structured","query":"Clean-energy companies founded since 2019 with no more than 200 employees"},
+  {"id":"b15","category":"structured","query":"Swiss pharmaceutical companies with revenue over $50 million"},
+
+  {"id":"b16","category":"supply_chain","query":"Suppliers of cosmetic packaging to direct-to-consumer beauty brands"},
+  {"id":"b17","category":"supply_chain","query":"Companies supplying battery-grade cathode materials to electric vehicle battery manufacturers"},
+  {"id":"b18","category":"supply_chain","query":"Suppliers of pharmaceutical packaging to medicine manufacturers"},
+  {"id":"b19","category":"supply_chain","query":"Companies supplying industrial automation systems to automotive manufacturers"},
+  {"id":"b20","category":"supply_chain","query":"Suppliers of temperature-controlled logistics services to pharmaceutical companies"},
+  {"id":"b21","category":"supply_chain","query":"Companies supplying solar inverters to commercial solar installers"},
+  {"id":"b22","category":"supply_chain","query":"Suppliers of sustainable packaging to food-delivery businesses"},
+  {"id":"b23","category":"supply_chain","query":"Companies providing payment infrastructure to e-commerce merchants"},
+
+  {"id":"b24","category":"manufacturer_application","query":"Manufacturers of industrial equipment used in food and beverage production"},
+  {"id":"b25","category":"manufacturer_application","query":"Manufacturers of wind turbine components in Europe"},
+  {"id":"b26","category":"manufacturer_application","query":"Companies manufacturing electric vehicle charging hardware"},
+  {"id":"b27","category":"manufacturer_application","query":"Manufacturers of laboratory equipment used by pharmaceutical companies"},
+  {"id":"b28","category":"manufacturer_application","query":"Manufacturers of warehouse automation and material-handling equipment"},
+  {"id":"b29","category":"manufacturer_application","query":"Manufacturers of heat-pump components in Europe"},
+  {"id":"b30","category":"manufacturer_application","query":"Manufacturers of temperature-controlled packaging for food delivery"},
+
+  {"id":"b31","category":"software_saas","query":"European B2B SaaS vendors providing payroll software"},
+  {"id":"b32","category":"software_saas","query":"Companies providing machine-learning infrastructure software"},
+  {"id":"b33","category":"software_saas","query":"B2B SaaS companies providing data analytics tools in Europe"},
+  {"id":"b34","category":"software_saas","query":"Cybersecurity software vendors serving financial institutions"},
+  {"id":"b35","category":"software_saas","query":"Marketplace platforms connecting construction contractors with material suppliers"},
+
+  {"id":"b36","category":"service_provider","query":"Companies providing solar engineering and installation services"},
+  {"id":"b37","category":"service_provider","query":"European contract pharmaceutical manufacturing service providers"},
+  {"id":"b38","category":"service_provider","query":"Artificial-intelligence consulting firms serving external business clients"},
+  {"id":"b39","category":"service_provider","query":"Third-party warehouse and fulfillment providers for e-commerce brands"},
+  {"id":"b40","category":"service_provider","query":"Companies providing payroll outsourcing services to hospitals"},
+
+  {"id":"b41","category":"owner_operator","query":"Companies owning and operating renewable energy generation assets"},
+  {"id":"b42","category":"owner_operator","query":"Companies owning or leasing logistics and warehouse real estate"},
+  {"id":"b43","category":"owner_operator","query":"Operators of electric vehicle charging networks in Europe"},
+  {"id":"b44","category":"owner_operator","query":"Companies operating online marketplaces for consumer goods"},
+
+  {"id":"b45","category":"technology_usage","query":"E-commerce companies using Shopify or a similar hosted commerce platform"},
+  {"id":"b46","category":"technology_usage","query":"Manufacturing companies using machine vision for quality inspection"},
+  {"id":"b47","category":"technology_usage","query":"Retail companies using artificial intelligence for demand forecasting"},
+
+  {"id":"b48","category":"subjective","query":"Fast-growing European fintech companies competing with traditional banks"},
+  {"id":"b49","category":"subjective","query":"Innovative clean-energy startups with evidence of recent commercial growth"},
+  {"id":"b50","category":"subjective","query":"Companies providing critical materials for scaling electric vehicle battery production"}
+]

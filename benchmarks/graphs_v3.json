@@ -1,0 +1,1387 @@
+[
+  {
+    "id": "b01",
+    "query": "Logistics service providers in Poland",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "eq",
+            "value": "PL"
+          },
+          {
+            "type": "semantic",
+            "id": "logistics_service_provider",
+            "statement": "The company provides transportation, freight forwarding, warehousing, distribution, or delivery of goods as a paid third-party service for external customers.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A Poland-based company that provides transportation, freight forwarding, warehousing, distribution, or delivery of goods as a paid third-party logistics service for external customers.",
+      "evidence_limitations": [
+        "Company profiles may not clearly distinguish third-party logistics providers from companies transporting or storing only their own goods.",
+        "The normalized primary country may not represent every country in which a multinational logistics company operates."
+      ]
+    }
+  },
+  {
+    "id": "b02",
+    "query": "Pharmaceutical manufacturers in Germany",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "eq",
+            "value": "DE"
+          },
+          {
+            "type": "semantic",
+            "id": "pharmaceutical_manufacturer",
+            "statement": "The company manufactures and commercially supplies pharmaceutical drugs, medicinal products, or active pharmaceutical ingredients.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A Germany-based company that manufactures and commercially supplies pharmaceutical drugs, medicinal products, or active pharmaceutical ingredients.",
+      "evidence_limitations": [
+        "Company profiles may not reveal whether manufacturing is performed directly or outsourced to contract manufacturers.",
+        "The normalized primary country may not identify the location of the company's manufacturing facilities."
+      ]
+    }
+  },
+  {
+    "id": "b03",
+    "query": "Food and beverage manufacturers in Italy",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "eq",
+            "value": "IT"
+          },
+          {
+            "type": "semantic",
+            "id": "food_beverage_manufacturer",
+            "statement": "The company manufactures and commercially sells food products, beverages, or both.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "An Italy-based company that manufactures and commercially sells food products, beverages, or both.",
+      "evidence_limitations": [
+        "Company profiles may not clearly distinguish direct manufacturing from private-label sourcing, importing, or distribution.",
+        "The normalized primary country may not identify where production facilities are located."
+      ]
+    }
+  },
+  {
+    "id": "b04",
+    "query": "Construction contractors in France",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "eq",
+            "value": "FR"
+          },
+          {
+            "type": "semantic",
+            "id": "construction_contractor",
+            "statement": "The company performs or manages building, civil-engineering, infrastructure, renovation, or other construction work under contract for external clients.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A France-based construction contractor that performs or manages building, infrastructure, civil-engineering, or renovation projects for external clients.",
+      "evidence_limitations": [
+        "Company profiles may not clearly distinguish construction contractors from property developers, architects, engineering consultancies, or building-material suppliers.",
+        "Some contractors may subcontract most physical construction work."
+      ]
+    }
+  },
+  {
+    "id": "b05",
+    "query": "Fintech companies in the United Kingdom",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "eq",
+            "value": "GB"
+          },
+          {
+            "type": "semantic",
+            "id": "fintech_company",
+            "statement": "The company commercially provides technology-enabled financial products, financial services, payment capabilities, or financial infrastructure to customers.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A United Kingdom-based company that commercially provides technology-enabled financial products, services, payment capabilities, or financial infrastructure.",
+      "evidence_limitations": [
+        "Company profiles may not clearly distinguish fintech companies from general software vendors that merely serve financial-sector customers.",
+        "The boundary between fintech companies and conventional financial institutions may be ambiguous."
+      ]
+    }
+  },
+  {
+    "id": "b06",
+    "query": "Renewable energy companies in Scandinavia",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "in_region",
+            "value": "Scandinavia"
+          },
+          {
+            "type": "semantic",
+            "id": "renewable_energy_company",
+            "statement": "The company commercially develops, generates, stores, distributes, or sells energy from renewable sources, or manufactures technology specifically used to produce renewable energy.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A Scandinavian company whose commercial business develops, generates, stores, distributes, or sells renewable energy, or manufactures technology specifically used for renewable-energy production.",
+      "evidence_limitations": [
+        "Definitions of Scandinavia may vary, particularly regarding whether Finland and Iceland are included.",
+        "Diversified companies may mention renewable energy even when it represents only a small part of their commercial operations."
+      ]
+    }
+  },
+  {
+    "id": "b07",
+    "query": "Software product companies in the United States",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "eq",
+            "value": "US"
+          },
+          {
+            "type": "semantic",
+            "id": "software_product_company",
+            "statement": "The company develops and commercially sells, licenses, or provides a repeatable software product to multiple external customers.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A United States-based company that develops and commercially sells, licenses, or provides a repeatable software product to multiple external customers.",
+      "evidence_limitations": [
+        "Company profiles may not clearly distinguish repeatable software products from custom software-development or IT consulting services.",
+        "Companies combining software products and consulting may not disclose the relative importance of each business line."
+      ]
+    }
+  },
+  {
+    "id": "b08",
+    "query": "Environmental consulting firms in Europe",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "in_region",
+            "value": "Europe"
+          },
+          {
+            "type": "semantic",
+            "id": "environmental_consulting_firm",
+            "statement": "The company provides environmental assessment, compliance, remediation, ecological, sustainability, or environmental-management advice as a paid consulting service to external clients.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A European consulting firm that provides environmental assessment, compliance, remediation, ecological, sustainability, or environmental-management advice to external clients.",
+      "evidence_limitations": [
+        "Company profiles may combine environmental consulting with engineering, testing, certification, or operational services without indicating their relative importance.",
+        "A company discussing its own environmental policies is not necessarily an environmental consulting provider."
+      ]
+    }
+  },
+  {
+    "id": "b09",
+    "query": "Public software companies with more than 5,000 employees",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "is_public",
+            "operator": "eq",
+            "value": true
+          },
+          {
+            "type": "hard_filter",
+            "field": "employee_count",
+            "operator": "gt",
+            "value": 5000
+          },
+          {
+            "type": "semantic",
+            "id": "software_company",
+            "statement": "The company develops and commercially sells, licenses, or provides software products or software platforms as a core business activity.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A publicly traded company with more than 5,000 employees that develops and commercially provides software products or platforms as a core business activity.",
+      "evidence_limitations": [
+        "Employee-count estimates may be outdated or differ from current regulatory disclosures.",
+        "Diversified public companies may have substantial software operations without software being a core business activity."
+      ]
+    }
+  },
+  {
+    "id": "b10",
+    "query": "Private European companies founded after 2020 with fewer than 100 employees",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "is_public",
+            "operator": "eq",
+            "value": false
+          },
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "in_region",
+            "value": "Europe"
+          },
+          {
+            "type": "hard_filter",
+            "field": "year_founded",
+            "operator": "gt",
+            "value": 2020
+          },
+          {
+            "type": "hard_filter",
+            "field": "employee_count",
+            "operator": "lt",
+            "value": 100
+          }
+        ]
+      },
+      "ranking_statement": "A private European company founded after 2020 with fewer than 100 employees.",
+      "evidence_limitations": [
+        "Private-company status may be uncertain when ownership or listing information is incomplete.",
+        "Employee-count estimates may be outdated, especially for recently founded companies.",
+        "The recorded founding year may refer to incorporation, operational launch, or a predecessor organization."
+      ]
+    }
+  },
+  {
+    "id": "b11",
+    "query": "United States construction companies with revenue above $100 million",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "eq",
+            "value": "US"
+          },
+          {
+            "type": "hard_filter",
+            "field": "revenue",
+            "operator": "gt",
+            "value": 100000000
+          },
+          {
+            "type": "semantic",
+            "id": "construction_company",
+            "statement": "The company performs or manages building, infrastructure, civil-engineering, renovation, or other construction work under contract for external clients.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A United States-based company with annual revenue above $100 million that performs or manages construction projects under contract for external clients.",
+      "evidence_limitations": [
+        "Revenue may be estimated, outdated, or unavailable for private companies.",
+        "Company profiles may not clearly distinguish construction contractors from property developers, engineering consultancies, architects, or building-material suppliers."
+      ]
+    }
+  },
+  {
+    "id": "b12",
+    "query": "Public retailers with more than 10,000 employees",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "is_public",
+            "operator": "eq",
+            "value": true
+          },
+          {
+            "type": "hard_filter",
+            "field": "employee_count",
+            "operator": "gt",
+            "value": 10000
+          },
+          {
+            "type": "semantic",
+            "id": "retailer",
+            "statement": "The company commercially sells goods directly to end customers through physical stores, online stores, or both.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A publicly traded company with more than 10,000 employees that commercially sells goods directly to end customers through physical or online retail channels.",
+      "evidence_limitations": [
+        "Employee-count estimates may be outdated or differ from current regulatory disclosures.",
+        "Diversified companies may operate retail channels without retail being their primary business."
+      ]
+    }
+  },
+  {
+    "id": "b13",
+    "query": "Private B2B SaaS companies in Europe with fewer than 500 employees",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "is_public",
+            "operator": "eq",
+            "value": false
+          },
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "in_region",
+            "value": "Europe"
+          },
+          {
+            "type": "hard_filter",
+            "field": "business_model",
+            "operator": "contains_all",
+            "value": [
+              "B2B",
+              "SaaS"
+            ]
+          },
+          {
+            "type": "hard_filter",
+            "field": "employee_count",
+            "operator": "lt",
+            "value": 500
+          }
+        ]
+      },
+      "ranking_statement": "A private European B2B SaaS company with fewer than 500 employees.",
+      "evidence_limitations": [
+        "Private-company status may be uncertain when ownership or listing information is incomplete.",
+        "Employee-count estimates may be outdated.",
+        "Business-model labels may not distinguish pure SaaS companies from firms combining subscription software with consulting or managed services."
+      ]
+    }
+  },
+  {
+    "id": "b14",
+    "query": "Clean-energy companies founded since 2019 with no more than 200 employees",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "year_founded",
+            "operator": "gte",
+            "value": 2019
+          },
+          {
+            "type": "hard_filter",
+            "field": "employee_count",
+            "operator": "lte",
+            "value": 200
+          },
+          {
+            "type": "semantic",
+            "id": "clean_energy_company",
+            "statement": "The company commercially develops, produces, stores, distributes, or enables energy with substantially lower greenhouse-gas emissions than conventional fossil-fuel alternatives.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A company founded in or after 2019 with no more than 200 employees whose commercial offering produces, distributes, stores, or enables lower-emission energy.",
+      "evidence_limitations": [
+        "The definition of clean energy may vary across energy sources and technologies.",
+        "Employee counts may change quickly for recently founded companies.",
+        "The recorded founding year may refer to incorporation, operational launch, or a predecessor organization.",
+        "Company claims may not include independently verified lifecycle-emissions evidence."
+      ]
+    }
+  },
+  {
+    "id": "b15",
+    "query": "Swiss pharmaceutical companies with revenue over $50 million",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "eq",
+            "value": "CH"
+          },
+          {
+            "type": "hard_filter",
+            "field": "revenue",
+            "operator": "gt",
+            "value": 50000000
+          },
+          {
+            "type": "semantic",
+            "id": "pharmaceutical_company",
+            "statement": "The company develops, manufactures, or commercially sells pharmaceutical drugs, medicinal products, or active pharmaceutical ingredients as a core business activity.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A Switzerland-based company with annual revenue above $50 million that develops, manufactures, or commercially sells pharmaceutical products or active pharmaceutical ingredients as a core business activity.",
+      "evidence_limitations": [
+        "Revenue may be estimated, outdated, or unavailable for private pharmaceutical companies.",
+        "Company profiles may not clearly distinguish pharmaceutical companies from biotechnology researchers, distributors, and contract service providers.",
+        "The normalized primary country may not identify where research or manufacturing operations occur."
+      ]
+    }
+  },
+  {
+    "id": "b16",
+    "query": "Suppliers of cosmetic packaging to direct-to-consumer beauty brands",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "dtc_beauty_packaging_supplier",
+            "statement": "The company manufactures or commercially supplies packaging designed for cosmetics and beauty products to external direct-to-consumer beauty brands.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A packaging manufacturer or supplier that commercially provides cosmetics and beauty-product packaging to external direct-to-consumer beauty brands.",
+      "evidence_limitations": [
+        "Customer relationships may be confidential or absent from company profiles.",
+        "Profiles may establish beauty-industry customers without showing that those customers use a direct-to-consumer business model.",
+        "Profiles may not clearly distinguish packaging suppliers from packaging designers, brokers, equipment vendors, or beauty brands purchasing packaging for internal use."
+      ]
+    }
+  },
+  {
+    "id": "b17",
+    "query": "Companies supplying battery-grade cathode materials to electric vehicle battery manufacturers",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "ev_cathode_material_supplier",
+            "statement": "The company manufactures or commercially supplies battery-grade cathode active materials or qualified cathode-material precursors to external manufacturers of electric-vehicle batteries.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A commercial supplier of battery-grade cathode active materials or qualified precursors to external electric-vehicle battery manufacturers.",
+      "evidence_limitations": [
+        "Specific battery-manufacturer customers and supply agreements may be confidential.",
+        "Company profiles may not establish that materials meet battery-grade specifications or are qualified for electric-vehicle batteries.",
+        "Some companies may supply raw minerals without producing cathode-ready materials or qualified precursors."
+      ]
+    }
+  },
+  {
+    "id": "b18",
+    "query": "Suppliers of pharmaceutical packaging to medicine manufacturers",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "pharmaceutical_packaging_supplier",
+            "statement": "The company manufactures or commercially supplies packaging designed for pharmaceutical or medicinal products to external medicine manufacturers.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A packaging manufacturer or supplier that commercially provides pharmaceutical or medicinal-product packaging to external medicine manufacturers.",
+      "evidence_limitations": [
+        "Medicine-manufacturer customer relationships may be confidential.",
+        "Company profiles may not distinguish direct packaging suppliers from packaging-equipment vendors, designers, brokers, or general distributors.",
+        "Claims of pharmaceutical suitability may not establish regulatory compliance in every market."
+      ]
+    }
+  },
+  {
+    "id": "b19",
+    "query": "Companies supplying industrial automation systems to automotive manufacturers",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "automotive_automation_system_supplier",
+            "statement": "The company develops, manufactures, integrates, or commercially supplies industrial automation systems used in production operations by external automotive manufacturers.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A commercial supplier or integrator of industrial automation systems used in production operations by external automotive manufacturers.",
+      "evidence_limitations": [
+        "Automotive customer relationships and project details may be confidential.",
+        "Company profiles may not distinguish complete automation-system suppliers from component-only vendors or general engineering consultancies.",
+        "Evidence of automotive-sector capability may not prove an active supply relationship."
+      ]
+    }
+  },
+  {
+    "id": "b20",
+    "query": "Suppliers of temperature-controlled logistics services to pharmaceutical companies",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "pharmaceutical_cold_chain_provider",
+            "statement": "The company provides temperature-controlled transportation, warehousing, or distribution as a paid third-party logistics service to external pharmaceutical companies.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A third-party logistics provider that commercially provides temperature-controlled transportation, warehousing, or distribution services to external pharmaceutical companies.",
+      "evidence_limitations": [
+        "Specific pharmaceutical customer relationships may be confidential.",
+        "Company profiles may claim cold-chain capability without documenting temperature ranges, certifications, geographic coverage, or operational scale.",
+        "Profiles may not distinguish directly operated logistics services from brokered or subcontracted services."
+      ]
+    }
+  },
+  {
+    "id": "b21",
+    "query": "Companies supplying solar inverters to commercial solar installers",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "commercial_solar_inverter_supplier",
+            "statement": "The company manufactures or commercially supplies solar inverters designed for commercial solar installations to external commercial solar installers.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A manufacturer or commercial supplier of solar inverters designed for commercial installations and supplied to external commercial solar installers.",
+      "evidence_limitations": [
+        "Commercial solar installer relationships may be confidential or absent from company profiles.",
+        "Profiles may describe commercial applications without proving that the company supplies commercial solar installers.",
+        "Profiles may not clearly distinguish inverter manufacturers and suppliers from installers or general electrical-equipment vendors."
+      ]
+    }
+  },
+  {
+    "id": "b22",
+    "query": "Suppliers of sustainable packaging to food-delivery businesses",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "food_delivery_sustainable_packaging_supplier",
+            "statement": "The company manufactures or commercially supplies reusable, recyclable, compostable, biodegradable, or materially reduced packaging designed for use by external food-delivery businesses.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A manufacturer or commercial supplier of sustainable packaging designed for and supplied to external food-delivery businesses.",
+      "evidence_limitations": [
+        "Sustainability claims may use inconsistent definitions and may not be independently verified.",
+        "Food-delivery customer relationships may be confidential.",
+        "Profiles may not establish that packaging is compatible with local recycling or composting infrastructure."
+      ]
+    }
+  },
+  {
+    "id": "b23",
+    "query": "Companies providing payment infrastructure to e-commerce merchants",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "ecommerce_payment_infrastructure_provider",
+            "statement": "The company commercially provides payment acceptance, gateway, processing, acquiring, orchestration, or transaction infrastructure to external e-commerce merchants.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A commercial payment-infrastructure provider offering payment acceptance, processing, acquiring, gateway, orchestration, or transaction capabilities to external e-commerce merchants.",
+      "evidence_limitations": [
+        "Company profiles may not distinguish direct payment-infrastructure providers from resellers, integration partners, or general financial-software vendors.",
+        "E-commerce merchant relationships may not be publicly disclosed.",
+        "Regulated payment responsibilities may vary by country and partner arrangement."
+      ]
+    }
+  },
+  {
+    "id": "b24",
+    "query": "Manufacturers of industrial equipment used in food and beverage production",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "food_beverage_equipment_manufacturer",
+            "statement": "The company manufactures and commercially sells industrial machinery or equipment used to process, produce, fill, package, inspect, or handle food and beverage products.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A manufacturer that commercially sells industrial machinery or equipment used in food and beverage production or processing.",
+      "evidence_limitations": [
+        "Company profiles may not clearly distinguish direct manufacturers from distributors or system integrators.",
+        "Equipment may serve many industries without food and beverage production being a significant application.",
+        "Some companies may outsource physical manufacturing."
+      ]
+    }
+  },
+  {
+    "id": "b25",
+    "query": "Manufacturers of wind turbine components in Europe",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "in_region",
+            "value": "Europe"
+          },
+          {
+            "type": "semantic",
+            "id": "wind_turbine_component_manufacturer",
+            "statement": "The company manufactures and commercially sells physical components specifically designed for use in wind turbines.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A European manufacturer that commercially sells physical components specifically designed for wind turbines.",
+      "evidence_limitations": [
+        "The normalized primary country may not identify where manufacturing facilities are located.",
+        "Company profiles may not distinguish direct manufacturing from distribution or contract sourcing.",
+        "General-purpose industrial components may be sold to wind-energy customers without being specifically designed for wind turbines."
+      ]
+    }
+  },
+  {
+    "id": "b26",
+    "query": "Companies manufacturing electric vehicle charging hardware",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "ev_charging_hardware_manufacturer",
+            "statement": "The company manufactures and commercially sells physical charging equipment or core charging hardware specifically designed for electric vehicles.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A manufacturer that commercially sells physical charging equipment or core charging hardware specifically designed for electric vehicles.",
+      "evidence_limitations": [
+        "Company profiles may not reveal whether hardware is manufactured directly or sourced from contract manufacturers.",
+        "Profiles may not clearly distinguish hardware manufacturers from charging-network operators, installers, software providers, or resellers.",
+        "Some products may be general electrical equipment rather than purpose-built electric-vehicle charging hardware."
+      ]
+    }
+  },
+  {
+    "id": "b27",
+    "query": "Manufacturers of laboratory equipment used by pharmaceutical companies",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "pharmaceutical_lab_equipment_manufacturer",
+            "statement": "The company manufactures and commercially sells laboratory instruments or equipment used by pharmaceutical companies for research, testing, quality control, or production.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A manufacturer that commercially sells laboratory instruments or equipment used by pharmaceutical companies for research, testing, quality control, or production.",
+      "evidence_limitations": [
+        "Pharmaceutical customer relationships may be confidential.",
+        "Company profiles may describe pharmaceutical applications without proving use by pharmaceutical companies.",
+        "Profiles may not clearly distinguish manufacturers from distributors, private-label sellers, or laboratory-service providers."
+      ]
+    }
+  },
+  {
+    "id": "b28",
+    "query": "Manufacturers of warehouse automation and material-handling equipment",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "warehouse_automation_equipment_manufacturer",
+            "statement": "The company manufactures and commercially sells physical automation or material-handling equipment used to move, store, retrieve, sort, pick, or transport goods within warehouses.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A manufacturer that commercially sells physical warehouse-automation or material-handling equipment for moving, storing, retrieving, sorting, picking, or transporting goods within warehouses.",
+      "evidence_limitations": [
+        "Company profiles may not distinguish direct equipment manufacturing from system integration or distribution.",
+        "Some companies may provide warehouse software or engineering services without manufacturing physical equipment.",
+        "General industrial equipment may be usable in warehouses without being designed for warehouse automation or material handling."
+      ]
+    }
+  },
+  {
+    "id": "b29",
+    "query": "Manufacturers of heat-pump components in Europe",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "in_region",
+            "value": "Europe"
+          },
+          {
+            "type": "semantic",
+            "id": "heat_pump_component_manufacturer",
+            "statement": "The company manufactures and commercially sells physical components specifically designed for use in heat-pump systems.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A European manufacturer that commercially sells physical components specifically designed for heat-pump systems.",
+      "evidence_limitations": [
+        "The normalized primary country may not identify where components are manufactured.",
+        "Company profiles may not distinguish direct manufacturers from distributors or private-label sellers.",
+        "General HVAC components may be compatible with heat pumps without being specifically designed for them."
+      ]
+    }
+  },
+  {
+    "id": "b30",
+    "query": "Manufacturers of temperature-controlled packaging for food delivery",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "food_delivery_temperature_packaging_manufacturer",
+            "statement": "The company manufactures and commercially sells insulated, refrigerated, or otherwise temperature-controlled packaging designed to maintain food temperatures during delivery.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A manufacturer that commercially sells temperature-controlled packaging designed to maintain safe food temperatures during delivery.",
+      "evidence_limitations": [
+        "Company profiles may not reveal whether packaging is manufactured directly or sourced from third parties.",
+        "Temperature-performance claims may omit test conditions, duration, or food-safety compliance.",
+        "Packaging designed for general cold-chain use may not be suitable for last-mile food delivery."
+      ]
+    }
+  },
+  {
+    "id": "b31",
+    "query": "European B2B SaaS vendors providing payroll software",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "in_region",
+            "value": "Europe"
+          },
+          {
+            "type": "hard_filter",
+            "field": "business_model",
+            "operator": "contains_all",
+            "value": [
+              "B2B",
+              "SaaS"
+            ]
+          },
+          {
+            "type": "semantic",
+            "id": "payroll_software_vendor",
+            "statement": "The company develops and commercially provides software that external business customers use to calculate, administer, or process employee payroll.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A European B2B SaaS vendor that develops and commercially provides payroll software to external business customers.",
+      "evidence_limitations": [
+        "Business-model labels may not distinguish pure SaaS products from software bundled with managed payroll services.",
+        "Company profiles may not clearly separate payroll functionality from broader HR or accounting features.",
+        "The normalized primary country may omit European operations of companies headquartered elsewhere."
+      ]
+    }
+  },
+  {
+    "id": "b32",
+    "query": "Companies providing machine-learning infrastructure software",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "ml_infrastructure_software_provider",
+            "statement": "The company develops and commercially licenses or provides software infrastructure used by external customers to build, train, deploy, monitor, optimize, or operate machine-learning models and workloads.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A software company that commercially provides infrastructure for external customers to build, train, deploy, monitor, optimize, or operate machine-learning models.",
+      "evidence_limitations": [
+        "The boundary between machine-learning infrastructure and application-layer artificial-intelligence software may be ambiguous.",
+        "Company profiles may emphasize artificial-intelligence capabilities without documenting infrastructure functionality.",
+        "Some offerings may be consulting services or unsupported open-source projects rather than commercial software products."
+      ]
+    }
+  },
+  {
+    "id": "b33",
+    "query": "B2B SaaS companies providing data analytics tools in Europe",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "business_model",
+            "operator": "contains_all",
+            "value": [
+              "B2B",
+              "SaaS"
+            ]
+          },
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "in_region",
+            "value": "Europe"
+          },
+          {
+            "type": "semantic",
+            "id": "data_analytics_software_provider",
+            "statement": "The company develops and commercially provides software tools that external business customers use to analyze, visualize, explore, or derive insights from data.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A European B2B SaaS company that commercially provides data-analysis, visualization, exploration, or insight-generation tools to external business customers.",
+      "evidence_limitations": [
+        "Business-model labels may not distinguish pure SaaS companies from firms combining software with consulting or managed services.",
+        "Company profiles may use broad analytics terminology for products with limited analytical functionality.",
+        "The normalized primary country may not represent all European markets served."
+      ]
+    }
+  },
+  {
+    "id": "b34",
+    "query": "Cybersecurity software vendors serving financial institutions",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "financial_cybersecurity_vendor",
+            "statement": "The company develops and commercially licenses or provides cybersecurity software to external banks, insurers, investment firms, payment companies, or other financial institutions.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A cybersecurity software vendor that commercially provides security products to external financial institutions such as banks, insurers, investment firms, or payment companies.",
+      "evidence_limitations": [
+        "Financial-institution customer relationships may be confidential.",
+        "Company profiles may claim financial-sector suitability without demonstrating active financial-institution customers.",
+        "Profiles may not clearly distinguish cybersecurity software products from consulting or managed security services."
+      ]
+    }
+  },
+  {
+    "id": "b35",
+    "query": "Marketplace platforms connecting construction contractors with material suppliers",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "business_model",
+            "operator": "contains",
+            "value": "marketplace"
+          },
+          {
+            "type": "semantic",
+            "id": "construction_material_marketplace",
+            "statement": "The company operates a commercial marketplace through which construction contractors discover, source, order, or transact with independent construction-material suppliers.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A marketplace operator connecting construction contractors with independent material suppliers for commercial discovery, sourcing, ordering, or transactions.",
+      "evidence_limitations": [
+        "Company profiles may describe a marketplace even when transactions occur outside the platform.",
+        "Profiles may not establish meaningful participation by both contractors and independent material suppliers.",
+        "Business-model labels may not distinguish multi-supplier marketplaces from single-vendor e-commerce stores or directories."
+      ]
+    }
+  },
+  {
+    "id": "b36",
+    "query": "Companies providing solar engineering and installation services",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "solar_engineering_installer",
+            "statement": "The company provides solar-system engineering and physical installation as paid third-party services to external customers.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A service provider that commercially engineers and physically installs solar-energy systems for external customers.",
+      "evidence_limitations": [
+        "Company profiles may not establish that both engineering and physical installation are performed directly.",
+        "Companies may subcontract installation while presenting themselves as full-service providers.",
+        "Service availability may vary by geography and customer segment."
+      ]
+    }
+  },
+  {
+    "id": "b37",
+    "query": "European contract pharmaceutical manufacturing service providers",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "in_region",
+            "value": "Europe"
+          },
+          {
+            "type": "semantic",
+            "id": "contract_pharma_manufacturer",
+            "statement": "The company manufactures pharmaceutical products or active pharmaceutical ingredients under commercial contract for external pharmaceutical customers.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A European contract manufacturer that commercially produces pharmaceutical products or active pharmaceutical ingredients for external pharmaceutical customers.",
+      "evidence_limitations": [
+        "Pharmaceutical customer relationships and manufacturing contracts may be confidential.",
+        "Company profiles may not clearly distinguish commercial manufacturing from development, testing, packaging, or consulting services.",
+        "The normalized primary country may not identify where manufacturing facilities are located."
+      ]
+    }
+  },
+  {
+    "id": "b38",
+    "query": "Artificial-intelligence consulting firms serving external business clients",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "ai_consulting_firm",
+            "statement": "The company provides artificial-intelligence strategy, implementation, integration, or advisory work as a paid consulting service to external business clients.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A consulting firm that commercially provides artificial-intelligence strategy, implementation, integration, or advisory services to external business clients.",
+      "evidence_limitations": [
+        "Company profiles may use artificial-intelligence terminology for conventional analytics or automation services.",
+        "Client identities and project outcomes may be confidential.",
+        "Profiles may not clearly distinguish consulting engagements from standardized software-product sales."
+      ]
+    }
+  },
+  {
+    "id": "b39",
+    "query": "Third-party warehouse and fulfillment providers for e-commerce brands",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "ecommerce_fulfillment_provider",
+            "statement": "The company operates warehousing and order-fulfillment services that store, pick, pack, and dispatch inventory on behalf of external e-commerce brands.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A third-party provider that operates warehousing and order-fulfillment services on behalf of external e-commerce brands.",
+      "evidence_limitations": [
+        "Company profiles may not establish which warehouse operations are directly operated rather than subcontracted.",
+        "E-commerce customer relationships may be confidential.",
+        "Service coverage, warehouse capacity, and supported fulfillment functions may vary by location."
+      ]
+    }
+  },
+  {
+    "id": "b40",
+    "query": "Companies providing payroll outsourcing services to hospitals",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "hospital_payroll_outsourcing_provider",
+            "statement": "The company manages payroll operations as a paid outsourced service on behalf of external hospitals.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A payroll outsourcing provider that commercially manages payroll operations on behalf of external hospitals.",
+      "evidence_limitations": [
+        "Hospital customer relationships may be confidential.",
+        "Company profiles may describe healthcare-sector capabilities without confirming hospital payroll engagements.",
+        "Profiles may not clearly distinguish outsourced payroll operations from payroll-software licensing or advisory services."
+      ]
+    }
+  },
+  {
+    "id": "b41",
+    "query": "Companies owning and operating renewable energy generation assets",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "renewable_asset_owner_operator",
+            "statement": "The company both owns and directly operates assets that commercially generate electricity or energy from renewable sources.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A renewable-energy asset owner-operator that both owns and directly operates commercial renewable-energy generation assets.",
+      "evidence_limitations": [
+        "Company profiles may not clearly distinguish asset ownership from development, management, or minority investment.",
+        "Operational responsibility may be delegated to subsidiaries or third parties.",
+        "Asset portfolios and ownership interests can change over time."
+      ]
+    }
+  },
+  {
+    "id": "b42",
+    "query": "Companies owning or leasing logistics and warehouse real estate",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "any",
+            "children": [
+              {
+                "type": "semantic",
+                "id": "logistics_real_estate_owner",
+                "statement": "The company owns real estate used for logistics or warehousing.",
+                "website_verifiable": true
+              },
+              {
+                "type": "semantic",
+                "id": "logistics_real_estate_lessee",
+                "statement": "The company leases real estate from property owners for use in logistics or warehousing operations.",
+                "website_verifiable": true
+              }
+            ]
+          }
+        ]
+      },
+      "ranking_statement": "A company that owns logistics or warehouse real estate or leases such real estate for its logistics or warehousing operations.",
+      "evidence_limitations": [
+        "The phrase leasing real estate can mean occupying property as a tenant or leasing property to external tenants; this graph interprets it as tenant occupancy.",
+        "Company profiles may not distinguish owned properties from leased facilities.",
+        "Property portfolios and lease arrangements can change frequently."
+      ]
+    }
+  },
+  {
+    "id": "b43",
+    "query": "Operators of electric vehicle charging networks in Europe",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "in_region",
+            "value": "Europe"
+          },
+          {
+            "type": "semantic",
+            "id": "ev_charging_network_operator",
+            "statement": "The company directly operates a commercial network of publicly or privately accessible electric-vehicle charging points.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A European company that directly operates a commercial network of electric-vehicle charging points.",
+      "evidence_limitations": [
+        "Company profiles may not distinguish charging-network ownership from operation, software management, or roaming access.",
+        "Network size and active charging-point counts may be outdated.",
+        "The normalized primary country may exclude European networks operated by companies headquartered elsewhere."
+      ]
+    }
+  },
+  {
+    "id": "b44",
+    "query": "Companies operating online marketplaces for consumer goods",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "business_model",
+            "operator": "contains",
+            "value": "marketplace"
+          },
+          {
+            "type": "semantic",
+            "id": "consumer_goods_marketplace",
+            "statement": "The company operates an online commercial marketplace through which multiple independent sellers offer consumer goods to buyers.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A marketplace operator running an online platform through which multiple independent sellers commercially offer consumer goods to buyers.",
+      "evidence_limitations": [
+        "Business-model labels may not distinguish multi-seller marketplaces from conventional online retailers.",
+        "Company profiles may not reveal whether sellers are independent or whether the company owns most listed inventory.",
+        "Some platforms combine marketplace and first-party retail models."
+      ]
+    }
+  },
+  {
+    "id": "b45",
+    "query": "E-commerce companies using Shopify or a similar hosted commerce platform",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "hosted_platform_ecommerce_user",
+            "statement": "The company sells products or services through its own online store and uses Shopify or another externally hosted commerce platform to operate that store.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "An e-commerce company that operates its own online store using Shopify or a comparable externally hosted commerce platform.",
+      "evidence_limitations": [
+        "Commerce-platform usage may be detectable only through technical website signals rather than explicit company statements.",
+        "Companies can migrate platforms without public announcements.",
+        "A hosted platform may power only one regional site, brand, or storefront rather than the entire e-commerce operation."
+      ]
+    }
+  },
+  {
+    "id": "b46",
+    "query": "Manufacturing companies using machine vision for quality inspection",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "manufacturer_using_machine_vision",
+            "statement": "The company manufactures physical products and uses machine-vision technology in its own production operations to inspect product or process quality.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A physical-goods manufacturer that uses machine vision in its own production operations for product or process quality inspection.",
+      "evidence_limitations": [
+        "Manufacturers may not publicly disclose internal inspection technologies.",
+        "Company profiles may describe a pilot or research project rather than a production deployment.",
+        "Evidence may not identify which facilities, products, or inspection stages use machine vision."
+      ]
+    }
+  },
+  {
+    "id": "b47",
+    "query": "Retail companies using artificial intelligence for demand forecasting",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "retailer_using_ai_forecasting",
+            "statement": "The company sells goods directly to end customers and uses artificial intelligence in its own operations to forecast demand for inventory, merchandising, or supply-chain planning.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A retailer that uses artificial intelligence in its own operations to forecast customer demand for inventory, merchandising, or supply-chain planning.",
+      "evidence_limitations": [
+        "Retailers may not publicly disclose internal forecasting systems.",
+        "Company profiles may announce pilots or vendor partnerships without confirming production use.",
+        "Artificial-intelligence terminology may be applied broadly to conventional statistical forecasting."
+      ]
+    }
+  },
+  {
+    "id": "b48",
+    "query": "Fast-growing European fintech companies competing with traditional banks",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "hard_filter",
+            "field": "country",
+            "operator": "in_region",
+            "value": "Europe"
+          },
+          {
+            "type": "semantic",
+            "id": "bank_competing_fintech",
+            "statement": "The company commercially provides technology-enabled financial products or services that substitute for products or services offered by traditional banks.",
+            "website_verifiable": true
+          },
+          {
+            "type": "semantic",
+            "id": "rapid_recent_growth",
+            "statement": "The available evidence shows rapid recent growth in customers, revenue, employees, transactions, products, funding, or geographic reach.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A fast-growing European fintech company whose technology-enabled financial products or services directly substitute for offerings from traditional banks.",
+      "evidence_limitations": [
+        "Growth claims may be self-reported, selective, or based on inconsistent metrics and time periods.",
+        "Company profiles may not provide enough historical data to compare growth reliably.",
+        "A technology vendor serving banks is not necessarily competing with them.",
+        "The normalized primary country may not represent all markets in which the company competes."
+      ]
+    }
+  },
+  {
+    "id": "b49",
+    "query": "Innovative clean-energy startups with evidence of recent commercial growth",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "innovative_clean_energy_startup",
+            "statement": "The company is presented as a startup or early-stage growth company that commercially develops a meaningfully differentiated technology, product, process, or business model for producing, storing, distributing, or enabling lower-emission energy.",
+            "website_verifiable": true
+          },
+          {
+            "type": "semantic",
+            "id": "recent_commercial_growth",
+            "statement": "The available evidence shows recent growth in paying customers, commercial contracts, revenue, deployments, production volume, transactions, or geographic sales reach.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "An innovative clean-energy startup with a differentiated commercial offering and concrete evidence of recent customer, contract, revenue, deployment, production, transaction, or geographic growth.",
+      "evidence_limitations": [
+        "Startup and innovation classifications are subjective and may be self-described.",
+        "Commercial-growth metrics may be private, selectively reported, or incomparable across companies.",
+        "Funding announcements alone do not demonstrate commercial growth.",
+        "Clean-energy claims may lack independent lifecycle-emissions evidence."
+      ]
+    }
+  },
+  {
+    "id": "b50",
+    "query": "Companies providing critical materials for scaling electric vehicle battery production",
+    "graph": {
+      "root": {
+        "type": "all",
+        "children": [
+          {
+            "type": "semantic",
+            "id": "critical_ev_battery_material_provider",
+            "statement": "The company commercially supplies raw, refined, processed, or engineered physical materials used in electric-vehicle battery production, with evidence that those materials are essential to production capacity, performance, cost, or supply availability at scale.",
+            "website_verifiable": true
+          }
+        ]
+      },
+      "ranking_statement": "A commercial supplier of materials essential to scaling electric-vehicle battery production capacity, performance, cost efficiency, or supply availability.",
+      "evidence_limitations": [
+        "Material criticality depends on battery chemistry, production process, geography, and current supply conditions.",
+        "Specific battery-manufacturer and automotive customer relationships may be confidential.",
+        "Company profiles may not establish battery-grade qualification, commercial production scale, or active electric-vehicle applications.",
+        "Claims about resolving supply constraints may be prospective rather than demonstrated."
+      ]
+    }
+  }
+]

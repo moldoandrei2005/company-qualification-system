@@ -1,0 +1,50 @@
+[
+  {
+    "id": "q01_logistics_romania",
+    "query": "Logistic companies in Romania"
+  },
+  {
+    "id": "q02_public_software",
+    "query": "Public software companies with more than 1,000 employees"
+  },
+  {
+    "id": "q03_food_france",
+    "query": "Food and beverage manufacturers in France"
+  },
+  {
+    "id": "q04_cosmetics_packaging",
+    "query": "Companies that could supply packaging materials for a direct-to-consumer cosmetics brand"
+  },
+  {
+    "id": "q05_us_construction",
+    "query": "Construction companies in the United States with revenue over $50 million"
+  },
+  {
+    "id": "q06_pharma_switzerland",
+    "query": "Pharmaceutical companies in Switzerland"
+  },
+  {
+    "id": "q07_b2b_hr_saas",
+    "query": "B2B SaaS companies providing HR solutions in Europe"
+  },
+  {
+    "id": "q08_clean_energy_startups",
+    "query": "Clean energy startups founded after 2018 with fewer than 200 employees"
+  },
+  {
+    "id": "q09_fast_growing_fintech",
+    "query": "Fast-growing fintech companies competing with traditional banks in Europe"
+  },
+  {
+    "id": "q10_ecommerce_platforms",
+    "query": "E-commerce companies using Shopify or similar platforms"
+  },
+  {
+    "id": "q11_scandinavian_renewables",
+    "query": "Renewable energy equipment manufacturers in Scandinavia"
+  },
+  {
+    "id": "q12_ev_battery_components",
+    "query": "Companies that manufacture or supply critical components for electric vehicle battery production"
+  }
+]

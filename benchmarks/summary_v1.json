@@ -1,0 +1,352 @@
+[
+  {
+    "id": "b01",
+    "query": "Logistics service providers in Poland",
+    "elapsed_seconds": 0.08258070000010775,
+    "hard_logic_pruned": 448,
+    "cross_encoder_pairs": 3
+  },
+  {
+    "id": "b02",
+    "query": "Pharmaceutical manufacturers in Germany",
+    "elapsed_seconds": 0.42758190000313334,
+    "hard_logic_pruned": 439,
+    "cross_encoder_pairs": 12
+  },
+  {
+    "id": "b03",
+    "query": "Food and beverage manufacturers in Italy",
+    "elapsed_seconds": 0.14853259999654256,
+    "hard_logic_pruned": 446,
+    "cross_encoder_pairs": 5
+  },
+  {
+    "id": "b04",
+    "query": "Construction contractors in France",
+    "elapsed_seconds": 1.1510992999974405,
+    "hard_logic_pruned": 411,
+    "cross_encoder_pairs": 40
+  },
+  {
+    "id": "b05",
+    "query": "Fintech companies in the United Kingdom",
+    "elapsed_seconds": 0.8467963000002783,
+    "hard_logic_pruned": 424,
+    "cross_encoder_pairs": 27
+  },
+  {
+    "id": "b06",
+    "query": "Renewable energy companies in Scandinavia",
+    "elapsed_seconds": 1.5302783000006457,
+    "hard_logic_pruned": 388,
+    "cross_encoder_pairs": 63
+  },
+  {
+    "id": "b07",
+    "query": "Software product companies in the United States",
+    "elapsed_seconds": 2.253194600001734,
+    "hard_logic_pruned": 365,
+    "cross_encoder_pairs": 86
+  },
+  {
+    "id": "b08",
+    "query": "Environmental consulting firms in Europe",
+    "elapsed_seconds": 6.858680899997125,
+    "hard_logic_pruned": 170,
+    "cross_encoder_pairs": 281
+  },
+  {
+    "id": "b09",
+    "query": "Public software companies with more than 5,000 employees",
+    "elapsed_seconds": 0.9462204000010388,
+    "hard_logic_pruned": 417,
+    "cross_encoder_pairs": 34
+  },
+  {
+    "id": "b10",
+    "query": "Private European companies founded after 2020 with fewer than 100 employees",
+    "elapsed_seconds": 0.020010100000945386,
+    "hard_logic_pruned": 329,
+    "cross_encoder_pairs": 0
+  },
+  {
+    "id": "b11",
+    "query": "United States construction companies with revenue above $100 million",
+    "elapsed_seconds": 1.373308199996245,
+    "hard_logic_pruned": 399,
+    "cross_encoder_pairs": 52
+  },
+  {
+    "id": "b12",
+    "query": "Public retailers with more than 10,000 employees",
+    "elapsed_seconds": 0.9019903000007616,
+    "hard_logic_pruned": 419,
+    "cross_encoder_pairs": 32
+  },
+  {
+    "id": "b13",
+    "query": "Private B2B SaaS companies in Europe with fewer than 500 employees",
+    "elapsed_seconds": 0.021104200000991113,
+    "hard_logic_pruned": 389,
+    "cross_encoder_pairs": 0
+  },
+  {
+    "id": "b14",
+    "query": "Clean-energy companies founded since 2019 with no more than 200 employees",
+    "elapsed_seconds": 5.4997532999987016,
+    "hard_logic_pruned": 231,
+    "cross_encoder_pairs": 220
+  },
+  {
+    "id": "b15",
+    "query": "Swiss pharmaceutical companies with revenue over $50 million",
+    "elapsed_seconds": 0.9512340000001132,
+    "hard_logic_pruned": 416,
+    "cross_encoder_pairs": 35
+  },
+  {
+    "id": "b16",
+    "query": "Suppliers of cosmetic packaging to direct-to-consumer beauty brands",
+    "elapsed_seconds": 11.25071420000313,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b17",
+    "query": "Companies supplying battery-grade cathode materials to electric vehicle battery manufacturers",
+    "elapsed_seconds": 11.177354200000991,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b18",
+    "query": "Suppliers of pharmaceutical packaging to medicine manufacturers",
+    "elapsed_seconds": 10.989952099997026,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b19",
+    "query": "Companies supplying industrial automation systems to automotive manufacturers",
+    "elapsed_seconds": 11.028404999997292,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b20",
+    "query": "Suppliers of temperature-controlled logistics services to pharmaceutical companies",
+    "elapsed_seconds": 10.930521599999338,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b21",
+    "query": "Companies supplying solar inverters to commercial solar installers",
+    "elapsed_seconds": 11.099899799999548,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b22",
+    "query": "Suppliers of sustainable packaging to food-delivery businesses",
+    "elapsed_seconds": 11.644104499995592,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b23",
+    "query": "Companies providing payment infrastructure to e-commerce merchants",
+    "elapsed_seconds": 11.152033799997298,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b24",
+    "query": "Manufacturers of industrial equipment used in food and beverage production",
+    "elapsed_seconds": 11.324602000000596,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b25",
+    "query": "Manufacturers of wind turbine components in Europe",
+    "elapsed_seconds": 7.075523899999098,
+    "hard_logic_pruned": 170,
+    "cross_encoder_pairs": 281
+  },
+  {
+    "id": "b26",
+    "query": "Companies manufacturing electric vehicle charging hardware",
+    "elapsed_seconds": 10.925446999994165,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b27",
+    "query": "Manufacturers of laboratory equipment used by pharmaceutical companies",
+    "elapsed_seconds": 11.156726000001072,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b28",
+    "query": "Manufacturers of warehouse automation and material-handling equipment",
+    "elapsed_seconds": 11.38872199999605,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b29",
+    "query": "Manufacturers of heat-pump components in Europe",
+    "elapsed_seconds": 6.707445500003814,
+    "hard_logic_pruned": 170,
+    "cross_encoder_pairs": 281
+  },
+  {
+    "id": "b30",
+    "query": "Manufacturers of temperature-controlled packaging for food delivery",
+    "elapsed_seconds": 11.269214600004489,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b31",
+    "query": "European B2B SaaS vendors providing payroll software",
+    "elapsed_seconds": 1.717532200003916,
+    "hard_logic_pruned": 388,
+    "cross_encoder_pairs": 63
+  },
+  {
+    "id": "b32",
+    "query": "Companies providing machine-learning infrastructure software",
+    "elapsed_seconds": 11.371441700001014,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b33",
+    "query": "B2B SaaS companies providing data analytics tools in Europe",
+    "elapsed_seconds": 1.6866144000014174,
+    "hard_logic_pruned": 388,
+    "cross_encoder_pairs": 63
+  },
+  {
+    "id": "b34",
+    "query": "Cybersecurity software vendors serving financial institutions",
+    "elapsed_seconds": 11.300959600004717,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b35",
+    "query": "Marketplace platforms connecting construction contractors with material suppliers",
+    "elapsed_seconds": 0.011060699995141476,
+    "hard_logic_pruned": 451,
+    "cross_encoder_pairs": 0
+  },
+  {
+    "id": "b36",
+    "query": "Companies providing solar engineering and installation services",
+    "elapsed_seconds": 10.993136700002651,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b37",
+    "query": "European contract pharmaceutical manufacturing service providers",
+    "elapsed_seconds": 6.671103599997878,
+    "hard_logic_pruned": 170,
+    "cross_encoder_pairs": 281
+  },
+  {
+    "id": "b38",
+    "query": "Artificial-intelligence consulting firms serving external business clients",
+    "elapsed_seconds": 10.879041100000904,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b39",
+    "query": "Third-party warehouse and fulfillment providers for e-commerce brands",
+    "elapsed_seconds": 11.222024199996667,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b40",
+    "query": "Companies providing payroll outsourcing services to hospitals",
+    "elapsed_seconds": 10.771217499997874,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 451
+  },
+  {
+    "id": "b41",
+    "query": "Companies owning and operating renewable energy generation assets",
+    "elapsed_seconds": 20.91413399999874,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 902
+  },
+  {
+    "id": "b42",
+    "query": "Companies owning or leasing logistics and warehouse real estate",
+    "elapsed_seconds": 20.966163299999607,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 902
+  },
+  {
+    "id": "b43",
+    "query": "Operators of electric vehicle charging networks in Europe",
+    "elapsed_seconds": 6.716455699999642,
+    "hard_logic_pruned": 170,
+    "cross_encoder_pairs": 281
+  },
+  {
+    "id": "b44",
+    "query": "Companies operating online marketplaces for consumer goods",
+    "elapsed_seconds": 0.0097578999993857,
+    "hard_logic_pruned": 451,
+    "cross_encoder_pairs": 0
+  },
+  {
+    "id": "b45",
+    "query": "E-commerce companies using Shopify or a similar hosted commerce platform",
+    "elapsed_seconds": 21.42759600000136,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 902
+  },
+  {
+    "id": "b46",
+    "query": "Manufacturing companies using machine vision for quality inspection",
+    "elapsed_seconds": 21.90866829999868,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 902
+  },
+  {
+    "id": "b47",
+    "query": "Retail companies using artificial intelligence for demand forecasting",
+    "elapsed_seconds": 21.88067790000059,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 902
+  },
+  {
+    "id": "b48",
+    "query": "Fast-growing European fintech companies competing with traditional banks",
+    "elapsed_seconds": 19.85042429999885,
+    "hard_logic_pruned": 170,
+    "cross_encoder_pairs": 843
+  },
+  {
+    "id": "b49",
+    "query": "Innovative clean-energy startups with evidence of recent commercial growth",
+    "elapsed_seconds": 43.88672229999793,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 1804
+  },
+  {
+    "id": "b50",
+    "query": "Companies providing critical materials for scaling electric vehicle battery production",
+    "elapsed_seconds": 22.68915769999876,
+    "hard_logic_pruned": 0,
+    "cross_encoder_pairs": 902
+  }
+]
